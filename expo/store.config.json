@@ -1,0 +1,33 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "App Workflow Analyzer",
+        "subtitle": "Understand how your app flows",
+        "description": "App Workflow Analyzer is a starting point for exploring how an app is organized.\n\nThe current version is an early shell. It opens to a simple home screen and includes a friendly not-found screen with a quick way back home, so you are never left stranded.\n\nThe interface is built with native feel in mind, using smooth animations, haptic feedback, and a clean modern look.\n\nThis release does not yet include workflow analysis features. It is a foundation for what comes next.",
+        "keywords": [
+          "process",
+          "diagram",
+          "productivity",
+          "tracker",
+          "review",
+          "audit",
+          "planner",
+          "flowchart",
+          "tool"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "App Workflow Analyzer",
+        "shortDescription": "A clean starter app with a simple home screen and smooth, native-feeling design.",
+        "fullDescription": "App Workflow Analyzer is an early version of a tool designed around understanding how an app is put together.\n\nWhat you get in this release:\n\nA simple home screen that opens right away. A helpful not-found screen with a button that takes you back home if you land somewhere unexpected.\n\nA modern interface with smooth animations, gradient visuals, and haptic feedback that make navigation feel responsive on your device.\n\nThis version is a foundation. It does not yet include workflow analysis tools, so expect a minimal experience focused on navigation and design.\n\nIf you like to follow a project from its first steps, this is the place to start."
+      }
+    }
+  }
+}
